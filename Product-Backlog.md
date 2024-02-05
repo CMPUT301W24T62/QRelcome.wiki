@@ -1,0 +1,1 @@
+This page contains the initial partial user stories into a backlog of the product's requirements
