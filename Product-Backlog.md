@@ -1,2 +1,2 @@
-This page contains the initial partial user stories into a backlog of the product's requirements
-Here is a link to the Kanban Board to track our progress
+This page contains the initial partial user stories into a backlog of the product's requirements.
+Here is a link to the [Kanban Board](https://github.com/orgs/CMPUT301W24T62/projects/1/views/2) to track our progress
