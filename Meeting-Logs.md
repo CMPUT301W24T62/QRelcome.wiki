@@ -11,3 +11,4 @@ plans: meeting possibly friday afternoon/evening to discuss project part 2 and m
 Meeting for lab4/ project part 2: 2/2/2024
 Spend the first part of meeting doing lab 4 participation and figuring out how to use git/github;
 planned how we are going to divide responsibilities for project part 2
+All members present
