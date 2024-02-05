@@ -15,5 +15,5 @@ All members present
 
 
 
-Meeting for project part 2: 2/5/2024
+Product Backlog Team Meeting for project part 2: 2/5/2024
 Pooja and Allison set up most of the product backlog, with risk, story point, priority, and criteria for each item in the user stories on eClass to this point.
