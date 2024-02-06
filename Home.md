@@ -2,6 +2,8 @@ Welcome to the QRelcome wiki!
 
 ## Members
 
+[Members](https://github.com/CMPUT301W24T62/QRelcome/wiki/Members)
+
 ## Meetings
 
 [Meeting Logs](https://github.com/CMPUT301W24T62/QRelcome/wiki/Meeting-Logs)
