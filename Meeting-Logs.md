@@ -4,7 +4,7 @@
 * Pooja created a github repository for the group
 * Added ccid and github usernames to QRelcome/doc/team.txt
 
-**TODO:** @Brendan Murray add ccid and github username and submit google form on elcass (edit: done)
+**TODO:** Brendan Murray add ccid and github username and submit google form on elcass (edit: done)
 
 **Plans:** Meeting possibly Friday afternoon/evening to discuss project part 2 and moving forward
 
