@@ -1,7 +1,9 @@
 
 
-|QRGen| | |
-| | | |
+|Class:| | |
+|Responsibilities:  | |Collaborator: |
+|Scanning: convert the QR code to string, check user into event and update the database, store user location.| | |
+|Creating: converts events into QRcode. | |camera, geo location, photos, AtendeeUser, OrganizingUser. |
 r: Scanning: convert the QR code to string, check user into event and update the database, store user location.
    Creating: converts events into QRcode.
 c: camera, geo location, photos, AtendeeUser, OrganizingUser.
