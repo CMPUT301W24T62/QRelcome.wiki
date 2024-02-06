@@ -2,7 +2,7 @@ Welcome to the QRelcome wiki!
 
 ## Members
 
-## Meetings List
+## Meetings
 
 ## Project Part 2
 
