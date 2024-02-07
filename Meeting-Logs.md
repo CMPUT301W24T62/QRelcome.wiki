@@ -1,10 +1,10 @@
-## Meeting 1: Project Part 1 (1/28/2024)
+## Team Meeting 1: Project Part 1 (1/28/2024)
 **Completed:**
 * Discussed possible app names
 * Pooja created a github repository for the group
 * Added ccid and github usernames to QRelcome/doc/team.txt
 
-**TODO:** Brendan Murray add ccid and github username and submit google form on elcass (edit: done)
+**TODO:** Brendan Murray add ccid and github username and submit google form on elcass
 
 **Plans:** Meeting possibly Friday afternoon/evening to discuss project part 2 and moving forward
 
@@ -15,7 +15,7 @@
 * Arjun
 * Soham
 
-## Meeting 2: Lab4 / Project Part 2 (2/2/2024)
+## Team Meeting 2: Lab4 / Project Part 2 (2/2/2024)
 **Completed:**
 * Spent the first part of meeting doing lab 4 participation and figuring out how to use git/github
 * Planned how we are going to divide responsibilities for project part 2: 
@@ -34,7 +34,7 @@
 * Soham
 * Brendan
 
-## Product Backlog Team Meeting: Project Part 2 (2/5/2024)
+### Product Backlog Team Meeting: Project Part 2 (2/5/2024)
 **Completed:**
 * Set up most of the product backlog, with risk, story point, priority, and criteria for each item in the user stories on eClass to this point
 
@@ -47,3 +47,27 @@
 **Members Present:**
 * Pooja
 * Allison
+
+## Team Meeting 3: Project Part 2 (2/6/2024)
+**Completed:**
+* Got the basic outline of storyboard done for initial screens, login and a small part of organizer screens
+* Discussed some of the classes to be implemented and got started on the CRC Cards
+* Updated mini teams:
+  * Story Board - Arjun, Brendan, Soham
+  * Product Backlog - Pooja, Allison
+  * CRC Cards - Abubakar, Pooja
+
+**Materials Shared:** OneNote Notebook containing storyboard outline (shared on discord server from: Pooja, to: Everyone)
+
+**TODO:** 
+* Complete at least 3/4th of the tasks designated before Monday meeting
+* Meet up with respective groups to work on respective parts of the project
+* Clarify doubts with TA during next lab 
+
+**Plans:** Meet up on Friday if groups are finding things difficult and need to collaborate with other teams, otherwise meet on Monday
+
+
+**Members Present:**
+* Pooja
+* Abubakar
+* Arjun
