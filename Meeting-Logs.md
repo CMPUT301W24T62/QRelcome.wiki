@@ -34,7 +34,7 @@
 * Soham
 * Brendan
 
-### Product Backlog Team Meeting: Project Part 2 (2/5/2024)
+## Product Backlog Team Meeting: Project Part 2 (2/5/2024)
 **Completed:**
 * Set up most of the product backlog, with risk, story point, priority, and criteria for each item in the user stories on eClass to this point
 
