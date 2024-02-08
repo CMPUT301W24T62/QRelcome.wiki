@@ -19,7 +19,7 @@ R: check into an event, view event details and announcements
 c: user, QRcode 
 
 C: OrganizerUser
-R: create new event, generate new QR code, use an existing QRcode, view list of attendees who have checked in, upload event posters (from device?), set alerts for important milestones, shows map with attendee check in locations
+R: create new event, generate new QR code, use an existing QRcode, view list of attendees who have checked in, upload event posters (from device?), set alerts for important milestones, shows map with attendee check in locations, view number of times attendee has checked in
 c: user, QRcode, location, map
 
 C:location
