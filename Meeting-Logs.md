@@ -74,12 +74,12 @@
 
 ## Team Meeting 4: Project Part 2 (2/12/2024)
 **Completed:**
-* 
+* Product backlog caught up to present, CRC cards finalized for the time being, storyboard finished being mapped out
 
 **Materials Shared:** 
 
 **TODO:** 
-* 
+* Finish prototyping the storyboard into Figma
 
 **Plans:** 
 
