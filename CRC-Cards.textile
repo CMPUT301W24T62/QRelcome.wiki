@@ -4,25 +4,19 @@
 |Responsibilities:  | Collaborator: |
 |Scanning: convert the QR code to string, check user into event, update the organizer database (decide to share/not share location) | camera, location, photos, AtendeeUser, OrganizingUser. |
 |Creating: converts events into QRcode, edits details of an existing QRcode. ||
+
+
+|Class: User|Collaborator: |
+|Responsibilities: store/retrieve/edit user info, gives/removes access to location, generate a profile picture from username | Admin, attendee, organizer, location|
+
+|Class: AttendeeUser|Collaborator: |
+|Responsibilities: check into an event, view event details and announcements|user, QRcode|
+
+|Class: OrganizerUser|Collaborator: |
+|Responsibilities: create new event, generate new QR code, use an existing QRcode, view list of attendees who have checked in, upload event posters (from device?), set alerts for important milestones, shows map with attendee check in locations, view number of times attendee has checked in |user, QRcode, location, map|
+
+|Class: location|Collaborator: |
+|Responsibilities: store lat and long of a particular location, declined by user if they do not want to keep geolocation active, show up on map|QRcode, Users, Map, Photo.|
+
 |Class: User|Collaborator: |
 |Responsibilities: ||
-
-|Class: User|Collaborator: |
-|Responsibilities: ||
-
-
-c: User
-R: store/retrieve/edit user info, gives/removes access to location, generate a profile picture from username
-c: Admin, attendee, organizer, location
-
-C: AttendeeUser
-R: check into an event, view event details and announcements
-c: user, QRcode 
-
-C: OrganizerUser
-R: create new event, generate new QR code, use an existing QRcode, view list of attendees who have checked in, upload event posters (from device?), set alerts for important milestones, shows map with attendee check in locations, view number of times attendee has checked in
-c: user, QRcode, location, map
-
-C:location
-R: store lat and long of a particular location, declined by user if they do not want to keep geolocation active, show up on map
-C: QRcode, Users, Map, Photo.
