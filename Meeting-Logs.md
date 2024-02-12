@@ -81,7 +81,7 @@
 **TODO:** 
 * Finish prototyping the storyboard into Figma
 
-**Plans:** 
+**Plans:** Call with TA on Wednesday if available
 
 
 **Members Present:**
