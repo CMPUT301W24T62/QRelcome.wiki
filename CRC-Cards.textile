@@ -4,11 +4,12 @@
 |Responsibilities:  | Collaborator: |
 |Scanning: convert the QR code to string, check user into event, update the organizer database (decide to share/not share location) | camera, location, photos, AtendeeUser, OrganizingUser. |
 |Creating: converts events into QRcode, edits details of an existing QRcode. ||
-r: Scanning: convert the QR code to string, check user into event, update the organizer database (decide to share/not share location), add event details 
-             into attendee dashboard    
-   Creating: converts events into QRcode, links QRcode to organizer dashboard
-   Editing: edits details of an existing QRcode
-c: camera, geo location, photos, AtendeeUser, OrganizingUser.
+|Class: User|Collaborator: |
+|Responsibilities: ||
+
+|Class: User|Collaborator: |
+|Responsibilities: ||
+
 
 c: User
 R: store/retrieve/edit user info, gives/removes access to location, generate a profile picture from username
