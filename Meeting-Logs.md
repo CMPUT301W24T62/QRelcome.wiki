@@ -71,3 +71,21 @@
 * Pooja
 * Abubakar
 * Arjun
+
+## Team Meeting 4: Project Part 2 (2/12/2024)
+**Completed:**
+* 
+
+**Materials Shared:** 
+
+**TODO:** 
+* 
+
+**Plans:** 
+
+
+**Members Present:**
+* Pooja
+* Abubakar
+* Arjun
+* Allison
