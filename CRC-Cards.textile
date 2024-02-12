@@ -18,5 +18,5 @@
 |Class: location|Collaborator: |
 |Responsibilities: store lat and long of a particular location, declined by user if they do not want to keep geolocation active, show up on map|QRcode, Users, Map, Photo.|
 
-|Class: User|Collaborator: |
+|Class: |Collaborator: |
 |Responsibilities: ||
