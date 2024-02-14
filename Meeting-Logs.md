@@ -76,13 +76,10 @@
 **Completed:**
 * Product backlog caught up to present, CRC cards finalized for the time being, storyboard finished being mapped out
 
-**Materials Shared:** 
-
 **TODO:** 
 * Finish prototyping the storyboard into Figma
 
 **Plans:** Call with TA on Wednesday if available
-
 
 **Members Present:**
 * Pooja
@@ -93,6 +90,9 @@
 ## Meeting with TA: Project Part 2 (2/14/2024)
 **Discussions:**
 * We were told to look through the MVC models to help perfect the CRC cards
+
+**TODO:**
+* Use figma to create the storyboard
 
 **Plans:** The TA told us he would look through the product backlog and give written feedback later
 
