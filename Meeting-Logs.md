@@ -89,3 +89,13 @@
 * Abubakar
 * Arjun
 * Allison
+
+## Meeting with TA: Project Part 2 (2/14/2024)
+**Discussions:**
+* We were told to look through the MVC models to help perfect the CRC cards
+
+**Plans:** The TA told us he would look through the product backlog and give written feedback later
+
+**Members Present:**
+* Pooja
+* Arjun
