@@ -90,6 +90,7 @@
 ## Meeting with TA: Project Part 2 (2/14/2024)
 **Discussions:**
 * We were told to look through the MVC models to help perfect the CRC cards
+* Discussed how to use product design page and how to create and edit a frame and export into a project whiteboard
 
 **TODO:**
 * Use figma to create the storyboard
