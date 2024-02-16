@@ -20,3 +20,97 @@
 
 |Class: |Collaborator: |
 |Responsibilities: ||
+
+
+
+***
+
+Class: InitialScreen
+Responsibilities: Manages user interface with initial screens; Display initial start screen; Display login screen on clicking start button; Allow user to choose to Login/SignUp/ContinueWithoutSigningUp; direct them to appropriate pages
+C: Login, SignUp, NoSignUp
+
+Class: Login
+Responsibilities: Accepts username and password; authenticates user information from database; directs them to appropriate pages
+C: InitialScreen, Attendee, Organizer, Admin, UserDB
+
+Class: SignUp
+Responsibilities: Displays a SignUp screen; Accepts username, email id and password; cross-checks user information to make sure no duplicate values are stored; directs them to choose role screen; sends user info to database; directs them to appropriate user screen
+C: InitialScreen, Attendee, Organizer, UserDB
+
+Class: NoSignUp
+Responsibilities: Assigns user a one-time username, directs them to attendee user page
+C: InitialScreen, Attendee
+
+***
+
+Class: UserDB
+Responsibilities: Retrieve user info from database, add new user info to database, edit user info in database, delete user info
+C: Login, SignUp, NoSignUp, UserProfiles
+
+Class: UserProfiles
+Responsibilities: Display user info, upload/deletion of profile pics, edit user info, send any newly added/edited user info to UserDB, deterministically generate profile pic, allow user to enable/disable geolocation tracking 
+C: Organizer, Attendee, Admin, UserDB, ImageDB
+
+***
+
+Class: Organizer
+Responsibilities: Display list of current events on home screen, direct organizer to appropriate event page on selecting an  event, allow organizer to generate new QRCode or reuse existing QRCode when they click on create event button
+C: (Login, SignUp), GenerateQRCode, ManageEvent, EventDB, Attendee
+
+Class: CreateEvent
+Responsibilities: Receives QRCode_id; Accepts user input for event details such as event name, location, date and time, event details; allows organizer to upload event poster; allows organizer to set milestones; sends event info along with QRCode_id to EventDB
+C: GenerateQRCode, (Organizer), EventDB, ImageDB
+
+Class: ManageEvent
+Responsibilities: Display list of attendees and number of times an attendee has checked in from EventAttendeeDB; Monitor real-time attendance; Send notifications to all attendees through the app; Allow organizer to see on a map where users are checking in from; Send notifications to organizer when milestones are reached
+C: Organizer, EventDB, EventAttendeeDB, Map
+
+Class: EventDB
+Responsibilities: Retrieve event information based on id, Add new event information, Retrieve list of all events, Retrieve list of current events
+C: Organizer, CreateEvent, ManageEvent
+
+***
+
+Class: Attendee
+Responsibilities: Scan a QRCode and send image to ScanQRCode class, Receive event_id from ScanQRCode class, check into the event using event_id, send attendee details to EventAttendeeDB display event details, receive notifications from organizer, display list of past events, direct to UserProfiles when attendee clicks on profile button
+C: UserProfiles, EventDB, EventAttendeeDB, ScanQRCode, Map
+
+Class: EventAttendeeDB
+Responsibilities: Retrieve list of attendees for a particular event, add new attendee to a particular event, keep track of number of times an attendee checked in to a particular event
+C: Attendee, EventDB, ManageEvent, Map
+
+Class: Admin
+Responsibilities: Browse profiles, images, events; Delete profiles, images, events
+C: UserDB, EventDB, ImageDB
+
+***
+
+Class: ScanQRCode
+Responsibilities: Accepts a QRCode image, Prepares the input image, returns appropriate event_id from QRCodeDB
+C: QRCodeDB, Attendee
+
+Class: GenerateQRCode
+Responsibilities: Generate new QRCode, display list of previous QRCodes for reuse, sends QRCode_id to CreateEvent class, receives event_id from CreateEvent class, sends QRCode info linked with event_id to QRCodeDB
+C: QRCodeDB, Organizer, CreateEvent
+
+Class: QRCodeDB
+Responsibilities: Retrieve QRCode info from database based on id, Add new QRCode info to database, Update existing QRCode info in database, Retrieve QRCode info of previous events from database
+C: ScanQRCode, GenerateQRCode
+
+***
+
+Class: Admin
+Responsibilities: Browse profiles, images, events; Delete profiles, images, events
+C: UserDB, EventDB, ImageDB
+
+***
+
+Class: ImageDB
+Responsibilities: Allow users to upload images from device, store uploaded images to database, retrieve image info
+C: UserProfiles, CreateEvent, Admin
+
+Class: Map
+Responsibilities: store lat and long of a particular location if user has enabled geolocation tracking
+C: ManageEvent, Attendee, EventAttendeeDB
+
+***
