@@ -146,22 +146,33 @@ Class: ScanQRCode
 Responsibilities: Accepts a QRCode image, Prepares the input image, returns appropriate event_id from QRCodeDB
 C: QRCodeDB, Attendee
 
-Class: GenerateQRCode
-Responsibilities: Generate new QRCode, display list of previous QRCodes for reuse, sends QRCode_id to CreateEvent class, receives event_id from CreateEvent class, sends QRCode info linked with event_id to QRCodeDB
-C: QRCodeDB, Organizer, CreateEvent
+|*GenerateQRCode*|
+|*Responsibilities*|*Collaborators*|
+|Generate new QRCode|QRCodeDB|
+|display list of previous QRCodes for reuse|Organizer|
+|sends QRCode_id to CreateEvent class|CreateEvent|
+|receives event_id from CreateEvent class||
+|sends QRCode info linked with event_id to QRCodeDB||
 
-Class: QRCodeDB
-Responsibilities: Retrieve QRCode info from database based on id, Add new QRCode info to database, Update existing QRCode info in database, Retrieve QRCode info of previous events from database
-C: ScanQRCode, GenerateQRCode
+|*QRCodeDB*|
+|*Responsibilities*|*Collaborators*|
+|Retrieve QRCode info from database based on id|ScanQRCode|
+|Add new QRCode info to database|GenerateQRCode|
+|Update existing QRCode info in database||
+|Retrieve QRCode info of previous events from database||
 
 ***
 
-Class: ImageDB
-Responsibilities: Allow users to upload images from device, store uploaded images to database, retrieve image info
-C: UserProfiles, CreateEvent, Admin
+|*ImageDB*|
+|*Responsibilities*|*Collaborators*|
+|Allow users to upload images from device|UserProfiles|
+|store uploaded images to database|CreateEvent|
+|retrieve image info|Admin|
 
-Class: Map
-Responsibilities: store lat and long of a particular location if user has enabled geolocation tracking
-C: ManageEvent, Attendee, EventAttendeeDB
+|*Map*||
+|*Responsibilities*|*Collaborators*|
+|store lat and long of a particular location if user has enabled geolocation tracking|ManageEvent|
+||Attendee|
+||EventAttendeeDB|
 
 ***
