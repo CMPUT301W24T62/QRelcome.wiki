@@ -50,14 +50,18 @@
 |Sends user info to database||
 |Directs them to appropriate user screen||
 
-Class: NoSignUp
-Responsibilities: Assigns user a one-time username, directs them to attendee user page
-C: InitialScreen, Attendee
+|*NoSignUp*||
+|*Responsibilities*|*Collaborators*|
+|Assigns user a one-time username| InitialScreen|
+|directs them to attendee user page|Attendee|
+
 
 ***
 
-Class: UserDB
-Responsibilities: Retrieve user info from database, add new user info to database, edit user info in database, delete user info
+|*UserDB*||
+|Retrieve user info from database
+|add new user info to database
+edit user info in database|delete user info
 C: Login, SignUp, NoSignUp, UserProfiles
 
 Class: UserProfiles
