@@ -59,28 +59,51 @@
 ***
 
 |*UserDB*||
-|Retrieve user info from database
-|add new user info to database
-edit user info in database|delete user info
-C: Login, SignUp, NoSignUp, UserProfiles
+|*Responsibilities*|*Collaborators*|
+|Retrieve user info from database|Login|
+|add new user info to database|SignUp|
+|edit user info in database|NoSignUp|
+|delete user info|UserProfiles|
 
-Class: UserProfiles
-Responsibilities: Display user info, upload/deletion of profile pics, edit user info, send any newly added/edited user info to UserDB, deterministically generate profile pic, allow user to enable/disable geolocation tracking 
-C: Organizer, Attendee, Admin, UserDB, ImageDB
 
-***
+|*UserProfiles*||
+|*Responsibilities*|*Collaborators*|
+|Display user info|Organizer|
+|upload/deletion of profile pics|Attendee|
+|edit user info|Admin|
+|send any newly added/edited user info to UserDB|UserDB|
+|deterministically generate profile pic|ImageDB|
+|allow user to enable/disable geolocation tracking||
 
-Class: Organizer
-Responsibilities: Display list of current events on home screen, direct organizer to appropriate event page on selecting an  event, allow organizer to generate new QRCode or reuse existing QRCode when they click on create event button
-C: (Login, SignUp), GenerateQRCode, ManageEvent, EventDB, Attendee
 
-Class: CreateEvent
-Responsibilities: Receives QRCode_id; Accepts user input for event details such as event name, location, date and time, event details; allows organizer to upload event poster; allows organizer to set milestones; sends event info along with QRCode_id to EventDB
-C: GenerateQRCode, (Organizer), EventDB, ImageDB
 
-Class: ManageEvent
-Responsibilities: Display list of attendees and number of times an attendee has checked in from EventAttendeeDB; Monitor real-time attendance; Send notifications to all attendees through the app; Allow organizer to see on a map where users are checking in from; Send notifications to organizer when milestones are reached
-C: Organizer, EventDB, EventAttendeeDB, Map
+
+|*Organizer*||
+|*Responsibilities*|*Collaborators*|
+|Display list of current events on home screen|(Login, SignUp)|
+|direct organizer to appropriate event page on selecting an  event|GenerateQRCode|
+|allow organizer to generate new QRCode or reuse existing QRCode when they click on create event button|ManageEvent|
+||EventDB|
+||Attendee|
+
+
+|*CreateEvent*||
+|*Responsibilities*|*Collaborators*|
+|Receives QRCode_id|GenerateQRCode|
+|Accepts user input for event details such as event name, location, date and time, event details|(Organizer)|
+|allows organizer to upload event poster|EventDB|
+|allows organizer to set milestones|ImageDB|
+|sends event info along with QRCode_id to EventDB||
+
+
+|*ManageEvent*||
+|*Responsibilities*|*Collaborators*|
+|Display list of attendees and number of times an attendee has checked in from EventAttendeeDB|Organizer|
+|Monitor real-time attendance|EventDB|
+|Send notifications to all attendees through the app|EventAttendeeDB|
+|Allow organizer to see on a map where users are checking in from|Map|
+|Send notifications to organizer when milestones are reached||
+
 
 Class: EventDB
 Responsibilities: Retrieve event information based on id, Add new event information, Retrieve list of all events, Retrieve list of current events
