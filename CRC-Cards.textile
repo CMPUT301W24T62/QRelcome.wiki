@@ -105,19 +105,34 @@
 |Send notifications to organizer when milestones are reached||
 
 
-Class: EventDB
-Responsibilities: Retrieve event information based on id, Add new event information, Retrieve list of all events, Retrieve list of current events
-C: Organizer, CreateEvent, ManageEvent
+|*EventDB*||
+|*Responsibilities*|*Collaborators*|
+|Retrieve event information based on id|Organizer|
+|Add new event information|CreateEvent|
+|Retrieve list of all events|ManageEvent|
+|Retrieve list of current events||
+
 
 ***
 
-Class: Attendee
-Responsibilities: Scan a QRCode and send image to ScanQRCode class, Receive event_id from ScanQRCode class, check into the event using event_id, send attendee details to EventAttendeeDB display event details, receive notifications from organizer, display list of past events, direct to UserProfiles when attendee clicks on profile button
-C: UserProfiles, EventDB, EventAttendeeDB, ScanQRCode, Map
+|*Attendee*||
+|*Responsibilities*|*Collaborators*|
+|Scan a QRCode and send image to ScanQRCode class|UserProfiles|
+|Receive event_id from ScanQRCode class| EventDB |
+|check into the event using event_id| EventAttendeeDB |
+|send attendee details to EventAttendeeDB display event details| ScanQRCode |
+|receive notifications from organizer| Map |
+|display list of past events||
+|direct to UserProfiles when attendee clicks on profile button||
 
-Class: EventAttendeeDB
-Responsibilities: Retrieve list of attendees for a particular event, add new attendee to a particular event, keep track of number of times an attendee checked in to a particular event
-C: Attendee, EventDB, ManageEvent, Map
+
+|*EventAttendeeDB*||
+|*Responsibilities*|*Collaborators*|
+|Retrieve list of attendees for a particular event| Attendee |
+|add new attendee to a particular event| EventDB |
+|keep track of number of times an attendee checked in to a particular event| ManageEvent |
+|| Map |
+C:,,,
 
 ***
 
