@@ -56,7 +56,8 @@
 |Display list of current events on home screen|(Login, SignUp)|
 |direct organizer to appropriate event page on selecting an  event|GenerateQRCode|
 |allow organizer to generate new QRCode or reuse existing QRCode when they click on create event button|ManageEvent|
-||EventDB|
+|allow organizer to upload QRCode from database to other applications on their device|EventDB|
+||QRCodeDB|
 ||Attendee|
 
 
