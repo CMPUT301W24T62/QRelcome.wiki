@@ -10,9 +10,8 @@ Here is a pdf for a clearer view of the mockup
 
 Here is a pdf for a clearer view of the storyboard
 
-[StoryBoard.pdf](https://github.com/CMPUT301W24T62/QRelcome/files/14316723/StoryBoard.pdf)
+[StoryBoard.pdf](https://github.com/CMPUT301W24T62/QRelcome/files/14316770/StoryBoard.pdf)
 
-<img width="4534" alt="StoryBoard" src="https://github.com/CMPUT301W24T62/QRelcome/assets/91141539/c186e930-dc26-4936-a76c-c44e3be67a18">
-
+<img width="4806" alt="StoryBoard" src="https://github.com/CMPUT301W24T62/QRelcome/assets/91141539/3514367e-49d8-443e-b4d5-b95faae16aae">
 
 
