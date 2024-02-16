@@ -25,17 +25,30 @@
 
 ***
 
-Class: InitialScreen
-Responsibilities: Manages user interface with initial screens; Display initial start screen; Display login screen on clicking start button; Allow user to choose to Login/SignUp/ContinueWithoutSigningUp; direct them to appropriate pages
-C: Login, SignUp, NoSignUp
+|*InitialScreen*||
+|*Responsibilities*|*Collaborators*|
+|Manages user interface with initial screens|Login|
+|Display initial start screen|SignUp|
+|Display login screen on clicking start button|NoSignUp|
+|Allow user to choose to Login/SignUp/ContinueWithoutSigningUp||
+|Direct them to appropriate pages||
 
-Class: Login
-Responsibilities: Accepts username and password; authenticates user information from database; directs them to appropriate pages
-C: InitialScreen, Attendee, Organizer, Admin, UserDB
+|*Login*||
+|*Responsibilities*|*Collaborators*|
+|Accepts username and password|InitialScreen|
+|Authenticates user information from database|Attendee|
+|Directs user to appropriate home screens|Organizer|
+||Admin|
+||UserDB|
 
-Class: SignUp
-Responsibilities: Displays a SignUp screen; Accepts username, email id and password; cross-checks user information to make sure no duplicate values are stored; directs them to choose role screen; sends user info to database; directs them to appropriate user screen
-C: InitialScreen, Attendee, Organizer, UserDB
+|*SignUp*||
+|*Responsibilities*|*Collaborators*|
+|Displays a SignUp screen|InitialScreen|
+|Accepts username, email id and password|Attendee|
+|Cross-checks user information to make sure no duplicate values are stored|Organizer|
+|Directs them to choose role screen|UserDB|
+|Sends user info to database||
+|Directs them to appropriate user screen||
 
 Class: NoSignUp
 Responsibilities: Assigns user a one-time username, directs them to attendee user page
