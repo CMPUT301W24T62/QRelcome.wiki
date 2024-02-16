@@ -28,7 +28,6 @@
 |Assigns user a one-time username| InitialScreen|
 |directs them to attendee user page|Attendee|
 
-
 ***
 
 |*UserDB*||
@@ -37,7 +36,6 @@
 |add new user info to database|SignUp|
 |edit user info in database|NoSignUp|
 |delete user info|UserProfiles|
-
 
 |*UserProfiles*||
 |*Responsibilities*|*Collaborators*|
@@ -48,27 +46,25 @@
 |deterministically generate profile pic|ImageDB|
 |allow user to enable/disable geolocation tracking||
 
-
-
+***
 
 |*Organizer*||
 |*Responsibilities*|*Collaborators*|
-|Display list of current events on home screen|(Login, SignUp)|
+|Display list of current events on home screen|Login|
 |direct organizer to appropriate event page on selecting an  event|GenerateQRCode|
 |allow organizer to generate new QRCode or reuse existing QRCode when they click on create event button|ManageEvent|
 |allow organizer to upload QRCode from database to other applications on their device|EventDB|
+||SignUp|
 ||QRCodeDB|
 ||Attendee|
-
 
 |*CreateEvent*||
 |*Responsibilities*|*Collaborators*|
 |Receives QRCode_id|GenerateQRCode|
-|Accepts user input for event details such as event name, location, date and time, event details|(Organizer)|
+|Accepts user input for event details such as event name, location, date and time, event details|Organizer|
 |allows organizer to upload event poster|EventDB|
 |allows organizer to set milestones|ImageDB|
 |sends event info along with QRCode_id to EventDB||
-
 
 |*ManageEvent*||
 |*Responsibilities*|*Collaborators*|
@@ -78,14 +74,12 @@
 |Allow organizer to see on a map where users are checking in from|Map|
 |Send notifications to organizer when milestones are reached||
 
-
 |*EventDB*||
 |*Responsibilities*|*Collaborators*|
 |Retrieve event information based on id|Organizer|
 |Add new event information|CreateEvent|
 |Retrieve list of all events|ManageEvent|
 |Retrieve list of current events||
-
 
 ***
 
@@ -98,7 +92,6 @@
 |receive notifications from organizer| Map |
 |display list of past events||
 |direct to UserProfiles when attendee clicks on profile button||
-
 
 |*EventAttendeeDB*||
 |*Responsibilities*|*Collaborators*|
