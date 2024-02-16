@@ -132,21 +132,24 @@
 |add new attendee to a particular event| EventDB |
 |keep track of number of times an attendee checked in to a particular event| ManageEvent |
 || Map |
-C:,,,
 
 ***
 
-Class: Admin
-Responsibilities: Browse profiles, images, events; Delete profiles, images, events
-C: UserDB, EventDB, ImageDB
+|*Admin*||
+|*Responsibilities*|*Collaborators*|
+|Browse profiles, images, events|UserDB|
+|Delete profiles, images, events|EventDB|
+||ImageDB|
 
 ***
 
-Class: ScanQRCode
-Responsibilities: Accepts a QRCode image, Prepares the input image, returns appropriate event_id from QRCodeDB
-C: QRCodeDB, Attendee
+|*ScanQRCode*||
+|*Responsibilities*|*Collaborators*|
+|Accepts a QRCode image|QRCodeDB|
+|Prepares the input image|Attendee|
+|returns appropriate event_id from QRCodeDB||
 
-|*GenerateQRCode*|
+|*GenerateQRCode*||
 |*Responsibilities*|*Collaborators*|
 |Generate new QRCode|QRCodeDB|
 |display list of previous QRCodes for reuse|Organizer|
@@ -154,7 +157,7 @@ C: QRCodeDB, Attendee
 |receives event_id from CreateEvent class||
 |sends QRCode info linked with event_id to QRCodeDB||
 
-|*QRCodeDB*|
+|*QRCodeDB*||
 |*Responsibilities*|*Collaborators*|
 |Retrieve QRCode info from database based on id|ScanQRCode|
 |Add new QRCode info to database|GenerateQRCode|
@@ -163,7 +166,7 @@ C: QRCodeDB, Attendee
 
 ***
 
-|*ImageDB*|
+|*ImageDB*||
 |*Responsibilities*|*Collaborators*|
 |Allow users to upload images from device|UserProfiles|
 |store uploaded images to database|CreateEvent|
