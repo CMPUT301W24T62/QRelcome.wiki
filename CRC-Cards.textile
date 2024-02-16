@@ -79,6 +79,8 @@ Class: EventAttendeeDB
 Responsibilities: Retrieve list of attendees for a particular event, add new attendee to a particular event, keep track of number of times an attendee checked in to a particular event
 C: Attendee, EventDB, ManageEvent, Map
 
+***
+
 Class: Admin
 Responsibilities: Browse profiles, images, events; Delete profiles, images, events
 C: UserDB, EventDB, ImageDB
@@ -96,12 +98,6 @@ C: QRCodeDB, Organizer, CreateEvent
 Class: QRCodeDB
 Responsibilities: Retrieve QRCode info from database based on id, Add new QRCode info to database, Update existing QRCode info in database, Retrieve QRCode info of previous events from database
 C: ScanQRCode, GenerateQRCode
-
-***
-
-Class: Admin
-Responsibilities: Browse profiles, images, events; Delete profiles, images, events
-C: UserDB, EventDB, ImageDB
 
 ***
 
