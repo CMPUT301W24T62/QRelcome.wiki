@@ -122,6 +122,7 @@
 |Accepts a QRCode image|QRCodeDB|
 |Prepares the input image|Attendee|
 |returns appropriate event_id from QRCodeDB||
+|returns whether to show details of event or check into event||
 
 |*GenerateQRCode*||
 |*Responsibilities*|*Collaborators*|
