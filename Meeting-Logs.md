@@ -66,6 +66,20 @@
 
 **Plans:** Meet up on Friday if groups are finding things difficult and need to collaborate with other teams, otherwise meet on Monday
 
+**Members Present:**
+* Pooja
+* Abubakar
+* Arjun
+
+## CRC Cards Team Meeting: Project Part 2 (2/8/2024)
+**Completed:**
+* Worked on QRCode, User, AttendeeUser, OrganizerUser, Location, Map classes
+
+**TODO:** 
+* Brainstorm and update CRC Cards
+* Clarify doubts with TA during lab 
+
+**Plans:** Meet up on Monday for regular team meeting
 
 **Members Present:**
 * Pooja
@@ -74,7 +88,9 @@
 
 ## Team Meeting 4: Project Part 2 (2/12/2024)
 **Completed:**
-* Product backlog caught up to present, CRC cards finalized for the time being, storyboard finished being mapped out
+* Product backlog caught up to present
+* CRC cards finalized for the time being
+* Storyboard finished being mapped out
 
 **TODO:** 
 * Finish prototyping the storyboard into Figma
@@ -93,10 +109,29 @@
 * Discussed how to use product design page and how to create and edit a frame and export into a project whiteboard
 
 **TODO:**
-* Use figma to create the storyboard
+* Use Figma to create the storyboard
 
 **Plans:** The TA told us he would look through the product backlog and give written feedback later
 
 **Members Present:**
 * Pooja
 * Arjun
+
+## Team Meeting 5: Project Part 2 (2/16/2024)
+**Completed:**
+* Storyboard
+* UI Mockups
+* CRC Cards
+* Product Backlog
+* Project Part 2
+
+**Materials Shared Prior to Meeting:** 
+* Storyboard Figma file (shared on discord server from: Arjun, to: Everyone)
+* UI Mockups Figma file (shared on discord server from: Pooja, to: Everyone)
+* Google Docs file (shared by email from: Pooja, to: Everyone)
+
+**Plans:** Have an online meeting soon to discuss Project Part 3
+
+**Members Present:**
+* Pooja
+* Allison
