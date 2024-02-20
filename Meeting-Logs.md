@@ -135,3 +135,33 @@
 **Members Present:**
 * Pooja
 * Allison
+
+## Team Meeting 6: Project Part 3 (2/20/2024)
+**Completed:**
+* Discussed how to go about project part 3
+* Planned to start with the first 5 classes in the CRC Cards
+* Allison created the firebase
+* Abubakar created the Android Studio project and connected it to the firebase database
+* Went over the Task Participation/Completion page to make sure everyone was okay with it
+* Tasks Assigned:
+  * InitialScreen - Arjun
+  * Login - Abubakar
+  * SignUp - Pooja
+  * NoSignUp - Soham
+  * UserDB - Allison
+
+**Materials Shared:** 
+* QRelcome firebase (shared on discord server and email from: Allison, to: Everyone)
+* google-servises.json (shared on discord server from: Abubakar, to: Everyone)
+
+**TODO:**
+* Work on the tasks assigned
+* Ask the TA what to do about the product backlog for project part 2
+
+**Plans:** Regular team meeting on Monday for Project Part 3
+
+**Members Present:**
+* Pooja
+* Allison
+* Abubakar
+* Soham
