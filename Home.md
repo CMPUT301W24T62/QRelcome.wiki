@@ -8,6 +8,10 @@ Welcome to the QRelcome wiki!
 
 [Meeting Logs](https://github.com/CMPUT301W24T62/QRelcome/wiki/Meeting-Logs)
 
+## Task Participation/Completion
+
+[Project Part 2](https://github.com/CMPUT301W24T62/QRelcome/wiki/Project-Part-2)
+
 ## Project Part 2
 
 [Product Backlog](https://github.com/CMPUT301W24T62/QRelcome/wiki/Product-Backlog)
