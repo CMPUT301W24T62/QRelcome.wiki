@@ -10,7 +10,7 @@ Welcome to the QRelcome wiki!
 
 ## Task Participation/Completion
 
-[Project Part 2](https://github.com/CMPUT301W24T62/QRelcome/wiki/Project-Part-2)
+[Project Part 2 Tasks](https://github.com/CMPUT301W24T62/QRelcome/wiki/Project-Part-2-Tasks)
 
 ## Project Part 2
 
