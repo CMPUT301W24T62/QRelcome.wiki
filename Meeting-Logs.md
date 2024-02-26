@@ -165,3 +165,26 @@
 * Allison
 * Abubakar
 * Soham
+
+## Team Meeting 7: Project Part 3 (2/26/2024)
+**Completed:**
+* Added Acceptance Criteria for new user stories (Allison)
+* Updated CRC Cards on google doc (Allison and Pooja)
+* Created an outline for new initial screens (Soham)
+* Tasks Assigned:
+  * MainActivity, Admin - Soham
+  * UserDB, EventDB - Allison
+  * Attendee, Organizer, Extra/New Screens Outline - Pooja
+
+**TODO:**
+* Work on the tasks assigned
+* Try to complete MainActivity, UserDB, Attendee before Thursday lab
+* Try to complete Admin, EventDB, Organizer before next Monday meeting
+* Complete outline screens and get them verified during next lab
+
+**Plans:** Meet up for the lab on Thursday
+
+**Members Present:**
+* Pooja
+* Allison
+* Soham
