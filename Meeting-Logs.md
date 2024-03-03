@@ -188,3 +188,27 @@
 * Pooja
 * Allison
 * Soham
+
+## Team Meeting 8: Project Part 3 (3/2/2024)
+**Completed:**
+* UserDB almost done (Allison)
+* New Storyboard outline almost done (Pooja)
+* Discussed all the new updates after meeting with TA on Thursday lab
+* Tasks Assigned:
+  * UUID - Allison
+  * EventDB, Add more fields to UserDB - Abubakar
+  * Organizer homescreen, Create New Event screen, Event Details (xml files, some basic functionalities) - Arjun
+  * Admin homescreen, Browse Profiles screen, Delete Profiles screen (xml files, some basic functionalities) - Soham
+  * QRCodeScanner, CameraActivity, Attendee homescreen, Scanscreen, Events Details screen (xml files, some basic functionalities) - Pooja
+
+**TODO:**
+* Work on the tasks assigned and try to complete them before Monday meeting
+
+**Plans:** Team meeting on Monday
+
+**Members Present:**
+* Pooja
+* Allison
+* Soham
+* Abubakar
+* Arjun
