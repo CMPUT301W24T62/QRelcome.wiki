@@ -19,3 +19,6 @@ Welcome to the QRelcome wiki!
 [CRC Cards](https://github.com/CMPUT301W24T62/QRelcome/wiki/CRC-Cards)
 
 [UI Mockup and Storyboard](https://github.com/CMPUT301W24T62/QRelcome/wiki/UI-Mockup-and-Storyboard)
+
+## Project Part 3
+[UML Diagram](https://github.com/CMPUT301W24T62/QRelcome/wiki/UML-Diagram)
