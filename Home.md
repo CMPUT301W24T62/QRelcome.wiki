@@ -22,3 +22,5 @@ Welcome to the QRelcome wiki!
 
 ## Project Part 3
 [UML Diagram](https://github.com/CMPUT301W24T62/QRelcome/wiki/UML-Diagram)
+
+[UI Mockup and Storyboard] (https://github.com/CMPUT301W24T62/QRelcome/wiki/UI-Mockup-and-Storyboard-part-3)
